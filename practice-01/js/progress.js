@@ -3,6 +3,10 @@
 const totalTasks = 14;
 const completedTasks = 4;
 
+console.log(
+  `Входные данные: totalTasks=${totalTasks}, completedTasks=${completedTasks}`
+);
+
 const isTotalTasksValid =
   Number.isFinite(totalTasks) &&
   Number.isInteger(totalTasks) &&

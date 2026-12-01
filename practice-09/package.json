@@ -1,0 +1,17 @@
+{
+  "name": "tip-js-practice-09",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:kr3": "node src/server.js --kr3",
+    "check:unit": "node --test checks/unit.test.js",
+    "check:api": "node --test checks/api.test.js",
+    "test": "npm run check:unit && npm run check:api",
+    "example": "node examples/books.js"
+  },
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}
